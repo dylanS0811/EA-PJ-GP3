@@ -1,0 +1,18 @@
+# IntelliJ
+.idea/
+*.iml
+/out/
+/target/
+
+# HTTP Client scratch
+/httpRequests/
+/dataSources/
+/dataSources.local.xml
+
+# OS
+.DS_Store
+
+# Env & secrets
+.env
+.env.*
+*.key
