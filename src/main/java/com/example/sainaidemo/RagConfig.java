@@ -17,13 +17,13 @@ public class RagConfig {
         return SimpleVectorStore.builder(embeddingModel).build();
     }
 
-    // ✅ Plain chat (no RAG)
+    // Plain chat (no RAG)
     @Bean(name = "plainChatClient")
     ChatClient plainChatClient(ChatClient.Builder builder) {
         return builder.build();
     }
 
-    // ✅ RAG chat (with advisor)
+    // RAG chat (with advisor)
     @Bean(name = "ragChatClient")
     ChatClient ragChatClient(ChatClient.Builder builder, VectorStore vectorStore) {
         var retriever = VectorStoreDocumentRetriever.builder()
